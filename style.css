@@ -280,6 +280,7 @@ body:has(.page:target) #contact {
   padding: 8px;
   background: white;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
 }
 .about-row {
   display: flex;
@@ -289,4 +290,22 @@ body:has(.page:target) #contact {
 
 .about-text {
   flex: 1;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+mjx-container {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+@media (max-width: 700px) {
+  .about-img {
+    float: none;
+    display: block;
+    width: 100%;
+    margin: 0 0 1rem 0;
+  }
 }
