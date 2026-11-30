@@ -282,15 +282,8 @@ body:has(.page:target) #contact {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   box-sizing: border-box;
 }
-.about-row {
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-}
 
-.about-text {
-  flex: 1;
-}
+
 img {
   max-width: 100%;
   height: auto;
@@ -301,11 +294,64 @@ mjx-container {
   overflow-y: hidden;
 }
 
+
+@media (max-width: 1024px) {
+  nav { padding: 0 30px; }
+  #hero, .page { padding-left: 60px; padding-right: 60px; }
+}
+
+
 @media (max-width: 700px) {
+  nav { padding: 0 12px; height: 56px; }
+  nav a { padding: 0 10px; font-size: 16px; }
+  #logo img { height: 36px; }
+
+  #hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    gap: 24px;
+  }
+  #hero div { white-space: normal; }
+  #hero h1 { font-size: 40px; }
+  #hero p { margin: 16px 0 32px; }
+  #hero img { height: auto; width: 80%; }
+
+  #contact {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .page { padding: 0 20px; }
+  #about blockquote { padding: 16px 20px; }
+
   .about-img {
     float: none;
     display: block;
     width: 100%;
-    margin: 0 0 1rem 0;
+    margin: 0 auto 1rem;
   }
+
+  #box {
+    flex-direction: column;
+    width: 90vw;
+    height: 85vh;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+  }
+  #box div { flex: none; }
+  #box h2 { font-size: 28px; }
+  #box p b { display: block; width: auto; }
+  #photos {
+    border-left: none;
+    border-top: 1px solid #ddd;
+    padding: 24px 0 0;
+    margin-top: 20px;
+    gap: 20px;
+  }
+  #photos img { width: calc(50% - 10px); height: 140px; }
 }
