@@ -1,56 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <title>Christopher Song</title>
   <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png">
 </head>
 <body>
   <nav>
-    <a href="#" id="logo">CS</a>
+    <a href="#facts" id="logo"><img src="logo.svg" alt="CS"></a>
     <div>
+      <a href="#">Home</a>
       <a href="#about">About</a>
       <a href="#research">Research</a>
       <a href="#resume">Resume</a>
-      <a href="#contact">Contact</a>
-      
     </div>
   </nav>
+
   <section id="hero">
     <div>
       <h1>Christopher Song</h1>
       <p>"If you bring that kind of enthusiasm to your work, it feels like play."<br>- Robert Lefkowitz</p>
       <a href="#about" id="btn">About Me</a>
     </div>
-    <img src="Chris.jpg">
+    <img src="Chris.jpg" alt="Christopher Song">
   </section>
+    <div id="contact">
+    <a href="https://www.linkedin.com/in/tophersong/" target="_blank">
+      <img src="linkedin.svg" alt="LinkedIn"> tophersong
+    </a>
+    <a href="mailto:chrisong@unc.edu">
+      <img src="email.svg" alt="Email"> chrisong@unc.edu
+    </a>
+  </div>
+
   <section id="about" class="page">
     <h2>About Me</h2>
     <blockquote>"Nobody ever figures out what life is all about, and it doesn't matter. Explore the world. Nearly everything is really interesting if you go into it deeply enough."<br>- Richard Feynman</blockquote>
 
-    <p>Consistent with Feynman's advice to explore deeply, the question arises: how much can we really know about life? During high school in my hometown of Devon, Pennsylvania, I was introduced to a series of lenses through which to view the natural world: biology, mathematics, philosophy, chemistry, physics. Each one of these lenses proffered their own methodologies for explaining how the world works, yet all of them claimed to describe the same shared reality.</p>
+    <img src="philly.jpg" alt="Philadelphia skyline along the Schuylkill River" class="about-img">
 
-    <p>For example, consider cell division. We file it under biology, since it's how one parent cell becomes two, and at the same time, it is driven molecularly by hydrogen bonds between DNA base pairs that belong to chemistry. The protons in these bonds are themselves governed by quantum tunneling, described by physics, occasionally slipping into positions that cause nitrogenous bases to spontaneously mutate (<a href="https://www.pnas.org/doi/pdf/10.1073/pnas.1114496108">Wang et al. 2011</a>). Even further, differential equations in mathematics, through the Schrödinger equation, can model how likely this proton tunneling is to trigger the tautomeric shifts that lead to mutations:</p>
+    <p>Consistent with Feynman's advice to explore deeply, the question arises: how much can we really know about life? During high school in my hometown of Devon, Pennsylvania, I was introduced to a plethora of lenses through which to view the natural world: biology, mathematics, chemistry, physics, philosophy. Each one of these frameworks proffered their own methodologies for explaining how the world works, yet all of them described the same shared reality.</p>
+    <p>If all of these fields really described the same physical world, I wondered whether I could follow one natural process through each of them. So, I started researching a fluorescent marker panel to visualize mismatch repair proteins on a single section of colorectal cancer. As I read, I learned that these proteins safeguard cell division, the biological process by which one parent cell becomes two. In turn, accurate cell division depends on hydrogen bonds between DNA base pairs, which are described by chemistry. The protons in these bonds can themselves undergo quantum tunneling, described by physics, occasionally shifting into positions that may convert nitrogenous bases into rare tautomers that mispair and cause spontaneous mutations (<a href="https://www.pnas.org/doi/10.1073/pnas.1114496108" target="_blank">Wang et al. 2011</a>). Even further, partial differential equations in mathematics, such as the Caldeira–Leggett master equation, can estimate how likely this proton tunneling is to trigger mutagenic tautomeric shifts (<a href="https://www.nature.com/articles/s42005-022-00881-8" target="_blank">Slocombe et al. 2022</a>):</p>
 
-    <p>\[ i\hbar \frac{\partial}{\partial t}\Psi(x,t) = \left[-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2} + V(x,t)\right]\Psi(x,t) \]</p>
+    <p>\[ \frac{\partial W}{\partial t} = \underbrace{-\frac{p}{m}\frac{\partial W}{\partial q} + \frac{\partial V}{\partial q}\frac{\partial W}{\partial p} - \frac{\hbar^2}{24}\frac{\partial^3 V}{\partial q^3}\frac{\partial^3 W}{\partial p^3} + \mathcal{O}(\hbar^4)}_{\text{Schrödinger dynamics}} + \underbrace{\gamma\frac{\partial pW}{\partial p}}_{\text{Dissipation}} + \underbrace{\gamma m k_B T\frac{\partial^2 W}{\partial p^2}}_{\text{Decoherence}} \]</p>
 
-    <p>Following a single process downward, the boundaries between subjects begin to dissolve. What looks like a natural division of knowledge may instead reflect how the mind divides it.</p>
+    <p>Yet, no computer can track every proton in a living cell (as of now!). The question, then, becomes: considering what is currently known in these fields and modern compute, how should researchers model a process, like cell division, to predict its behavior as accurately as possible?</p>
 
-    <p>My IDST will investigate the neuroscientific and mathematical underpinnings of how the human brain forms categories of information, and how we reflect on and regulate that process, known as metacognition. However, the brain is staggeringly complex. Within a single second, trillions upon trillions of molecular interactions unfold across its roughly 86 billion neurons. For this reason, my IDST will also explore the anthropological dimension of cognition: how purely mechanistic interactions have evolved to give rise to subjective consciousness.</p>
+    <p>As such, my IDST will investigate the biological and mathematical underpinnings of cell signaling to learn how machine learning can model these pathways. I intend to discover whether prior biological knowledge improves these models through a true biological inductive bias or simply through sparsity-driven regularization. However, a single cell is staggeringly complex. At any moment, billions of protein molecules exist inside it, so current models must decide what to keep and what to leave out. Those choices often depend on which components researchers believe matter most. For this reason, my IDST will also explore the philosophical dimension of biology: the ontological question of to what extent signaling pathways can be defined as real entities or human abstractions, and the teleological question of how, if at all, cells carry out goal-directed behavior. Through my IDST, I aim to guide the discovery of robust, generalizable biomarkers and novel therapeutic targets for in silico drug development.</p>
 
-    <p>These questions are what draw me to medicine. Medicine, I realized, divides the soma much like academia divides knowledge, into specialties such as cardiology, neurology, and oncology, even though every patient is one connected system. Medical diagnostics, itself, is an act of categorization. Physicians take a set of symptoms and categorize them into a disease. When categorization goes wrong, often because of overconfidence or mental shortcuts, patients are harmed. As such, metacognition, the ability to recognize what we don't know and when to question our first impression, may be one of the most important skills a physician can have. My passion for neurobiology and mathematics has motivated me to become a physician-scientist specializing in computational neuropathology.</p>
+    <p>In addition to my IDST, I plan to work as an EMT in North Carolina starting in fall 2027 to prepare for the patient side of a medical career. Practicing as an EMT will put me in situations where I'll have to treat patients without ideal resources or complete information. Learning to make decisions under those conditions will prepare me for my future goal of becoming a physician-scientist, because doctors in the clinic and models in research both have to work from incomplete information. As a physician-scientist, I aim to make diagnostic tools that connect patients to the "most" efficacious treatments. In doing so, my ultimate objective is to extend Feynman's assertion: to keep exploring life deeply while also integrating my knowledge into patient care, so that others may continue to explore the world for themselves as well.</p>
   </section>
+
+  <section id="research" class="page">
+    <h2>Research Statement</h2>
+    <p>My research interest is in neural network models of cell signaling pathways. Currently, pathway-constrained neural networks build known biological wiring into their architecture and can outperform standard models at predicting disease outcomes from multi-omics data (Elmarakeby et al., 2021). Yet, a recent large-scale comparison found that models with randomly shuffled wiring performed just as well, suggesting their advantage may come from having fewer connections that make the model less prone to overfitting (Caranzano et al., 2026). As such, this leads me to posit: what, if any, causal relationship exists between the biological accuracy of pathway wiring in a neural network and its ability to identify reliable biomarkers from multi-omics data? If such a relationship is established, these findings could show how biological knowledge can be integrated into models more effectively. Consequently, this insight would guide the identification of trustworthy biomarkers and therapeutic targets for in silico drug development. </p>
   </section>
+
   <section id="resume" class="page">
     <iframe src="Resume.pdf"></iframe>
   </section>
-    <section id="research" class="page">
-    <h2>Research Statement</h2>
-    <p>I am a student at the University of North Carolina at Chapel Hill, majoring in biology and mathematics. My interdisciplinary (IDST) major will use the intersection of neuroscience, mathematics, and anthropology to study cognitive categorization and metacognition.</p>
-  </section>
-    <section id="contact" class="page">
+
+  <section id="contact" class="page">
     <h2>Contact</h2>
     <p>Email: <a href="mailto:chrisong@ad.unc.edu">chrisong@ad.unc.edu</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/tophersong/">Christopher's linkedin</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/tophersong/" target="_blank">Christopher's LinkedIn</a></p>
   </section>
+
+  <div id="facts">
+    <div id="box">
+      <a href="#" id="close">X</a>
+      <div>
+        <h2>Quick Facts About Me</h2>
+        <p><b>Name:</b> Christopher Song</p>
+        <p><b>Age:</b> <span id="age"></span></p>
+        <p><b>Hometown:</b> Devon, PA</p>
+        <p><b>School:</b> <span class="unc">UNC Chapel Hill</span></p>
+        <p><b>Favorite Color:</b> <span class="royal">Royal Blue</span></p>
+        <p><b>Favorite Tennis Player:</b> <span class="gold">Roger Federer</span></p>
+        <p><b>Favorite Star:</b> Vega</p>
+        <p><b>Learning:</b> Understand by Keshi (guitar)</p>
+        <p><b>Typing Speed:</b> 142 wpm</p>
+        <p><b>Wordle Streak:</b> <span id="wordle"></span> days</p>
+      </div>
+      <div id="photos">
+        <img src="photos/DSCN3146.jpg">
+        <img src="photos/IMG_9255.jpg">
+        <img src="photos/IMG_0119.jpg">
+        <img src="photos/IMG_0206.jpg">
+        <img src="photos/IMG_0207.jpg">
+        <img src="photos/IMG_0209.jpg">
+        <img src="photos/IMG_0211.jpg">
+        <img src="photos/IMG_7413.jpg">
+        <img src="photos/IMG_8046.jpg">
+        <img src="photos/IMG_8344.jpg">
+        <img src="photos/_DSC6316.jpg">
+      </div>
+    </div>
+  </div>
+
+  <div id="zoom"><img></div>
+
+  <script>
+    document.getElementById("wordle").textContent =
+    962 + Math.floor((new Date() - new Date(2026, 10, 27)) / 86400000);
+    const b = new Date(2008, 7, 30, 11, 2);
+    setInterval(() => {
+      const n = new Date();
+      let y = n.getFullYear() - 2008;
+      let last = new Date(b);
+      last.setFullYear(2008 + y);
+      if (last > n) last.setFullYear(2008 + --y);
+      const s = Math.floor((n - last) / 1000);
+      document.getElementById("age").textContent =
+        `${y} yr, ${Math.floor(s / 86400)} d, ${Math.floor(s % 86400 / 3600)} hr, ${Math.floor(s % 3600 / 60)} min, ${s % 60} sec`;
+    }, 1000);
+
+    const zoom = document.getElementById("zoom");
+    const big = zoom.querySelector("img");
+    let from;
+    const fly = (back) => {
+      const r = from.getBoundingClientRect(), b = big.getBoundingClientRect();
+      const start = `translate(${r.x + r.width / 2 - b.x - b.width / 2}px, ${r.y + r.height / 2 - b.y - b.height / 2}px) scale(${r.width / b.width})`;
+      big.animate([{ transform: start }, { transform: "none" }],
+        { duration: 300, easing: "ease-out", direction: back ? "reverse" : "normal" });
+    };
+    document.querySelectorAll("#photos img").forEach(img => {
+      img.onclick = () => {
+        from = img;
+        big.src = img.src;
+        big.decode().then(() => {
+          zoom.classList.add("show");
+          fly(false);
+        });
+      };
+    });
+    zoom.onclick = () => {
+      fly(true);
+      zoom.classList.remove("show");
+    };
+        const facts = document.getElementById("facts");
+    facts.onclick = e => {
+      if (e.target === facts) location.hash = "";
+    };
+  </script>
 </body>
 </html>
